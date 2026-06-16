@@ -30,22 +30,17 @@ const puntos = {
         titulo: "Cafetería - Bienvenida",
         desc: `=================== PUNTO DE PARTIDA ==============
 
-Te damos la bienvenida a la Ruta Cafetera Experiencial. Aquí conocerás nuestro laboratorio, planta procesadora, trilladora y cafetería.
+El recorrido tendrá una duración aproximada de 12 horas (medio día completo), diseñado para brindar una experiencia inmersiva y enriquecedora.
 
-  Se te entregarán los implementos necesarios para subir a la chacra.
-  Tiempo estimado: 1 hora
+La actividad será guiada por un miembro de la comunidad con amplia experiencia, lo que garantiza un acompañamiento seguro, auténtico y con conocimiento local.
 
-  Luego abordaremos el carro para un viaje de 30 minutos hacia la FINCA FORTUNA DE PEDRO, donde viven las plantaciones de café.
+El tour se podrá realizar durante todo el año, adaptándose a las temporadas y ofreciendo distintas actividades según la época, lo que permite vivir experiencias únicas en cada visita.
 
-  Prepárate para vivir el café desde la cosecha hasta la taza, en contacto directo con nuestra cultura y productores locales.
+Contaremos con el respaldo de instituciones como DEVIDA y PROVRAEM, lo que asegura la formalidad, seguridad y compromiso con el desarrollo sostenible de la zona.
 
-  ¡Te esperamos para vivir esta experiencia auténtica en el VRAEM!
-
- ------ VALOR AGREGADO: -------
-• Experiencia auténtica y personalizada
-• Conexión directa con productores locales
-• Café de especialidad del VRAEM
-• Productos 100% artesanales`
+ --------------------------- Cada participante recibirá: ---------------------
+• Un mapa del recorrido, para una mejor orientación durante la experiencia.
+• Acceso a puntos estratégicos para sesiones fotográficas, ideales para capturar los mejores momentos del recorrido.`
       },
       {
         tipo: "imagen",
